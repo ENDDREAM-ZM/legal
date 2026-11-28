@@ -88,4 +88,4 @@
 
 如你对本政策有任何疑问、意见或请求，可通过以下方式联系开发者：
 
-- GitHub Issues：[你的仓库地址]/issues
+- GitHub Issues：https://github.com/ENDDREAM-ZM/Tracing/issues
